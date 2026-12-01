@@ -1,6 +1,7 @@
 ---
 slug: assa-aravindh
 name: Dr. Assa Aravindh
+photo: /uploads/WhatsApp Image 2026-12-01 at 23.33.23.jpeg
 groups:
   - scholar
 affiliation: >-
