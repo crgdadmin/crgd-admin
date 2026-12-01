@@ -1,7 +1,6 @@
 ---
 slug: assa-aravindh
 name: Dr. Assa Aravindh
-photo: /uploads/AssaAravindhProfile - Assa Aravindh.jpg
 groups:
   - scholar
 affiliation: >-
