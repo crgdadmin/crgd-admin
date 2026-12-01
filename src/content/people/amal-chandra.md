@@ -6,23 +6,26 @@ role: Founder, President and CEO
 groups:
   - founder
   - governing-board
-affiliation: Author, Policy Analyst and Columnist | National Affairs Editor,
-  OPEN TAB | The Statement Fellow, SFL
+affiliation: >-
+  Author, Policy Analyst and Columnist | National Affairs Editor, OPEN TAB | The
+  Statement Fellow, SFL
 expertise:
   - Democracy
   - Governance
   - Strategic affairs
   - Accountability
   - Public policy
-shortBio: Amal Chandra is an author, public policy analyst, political
-  commentator, and columnist whose work focuses on democracy, governance,
-  strategic affairs, accountability, and public policy.
-email: president@crgd.in  |  amalchandra@crgd.in
+shortBio: >-
+  Amal Chandra is an author, public policy analyst, political commentator, and
+  columnist whose work focuses on democracy, governance, strategic affairs,
+  accountability, and public policy.
+email: "president@crgd.in  "
 linkedin: https://www.linkedin.com/in/amal-chandra-7aa947115
 x: https://x.com/ens_socialis
 featured: true
 order: 1
 placeholder: false
+centres: []
 ---
 Amal Chandra is an author, public policy analyst, political commentator, and columnist whose work focuses on democracy, governance, strategic affairs, accountability, and public policy.
 
