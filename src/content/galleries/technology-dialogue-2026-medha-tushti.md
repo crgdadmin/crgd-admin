@@ -23,7 +23,8 @@ photos:
     caption: A panel discussion in session at Technology Dialogue 2026.
     credit: ""
   - image: /uploads/technology-dialogue-2026-medha-tushti-4.jpg
-    caption: Medha Tushti with a fellow participant at Technology Dialogue 2026.
+    caption: Medha Tushti with Dr. Ajay Kumar Sood, Principal Scientific Adviser
+      to the Government of India, at Technology Dialogue 2026.
     credit: ""
 featured: false
 placeholder: false
