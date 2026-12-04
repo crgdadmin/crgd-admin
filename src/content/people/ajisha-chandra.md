@@ -1,7 +1,7 @@
 ---
 slug: ajisha-chandra
 name: Ajisha C.
-photo: /uploads/Ajisha Headshot.jpg
+photo: /uploads/Ajisha HS, 2.jpeg
 groups:
   - scholar
 affiliation: >-
