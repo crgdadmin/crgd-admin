@@ -4,6 +4,9 @@ name: Ajisha C.
 photo: /uploads/Ajisha Headshot.jpg
 groups:
   - scholar
+affiliation: >-
+  Completed her doctoral research in the Dept. of History, School of Social
+  Sciences, University of Hyderabad. H
 centres:
   - tourism-and-culture
   - state-and-politics
