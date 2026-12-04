@@ -6,7 +6,7 @@ groups:
   - scholar
 affiliation: >-
   Completed her doctoral research in the Dept. of History, School of Social
-  Sciences, University of Hyderabad. H
+  Sciences, University of Hyderabad.
 centres:
   - tourism-and-culture
   - state-and-politics
