@@ -5,8 +5,8 @@ photo: /uploads/WhatsApp Image 2026-12-05 at 18.28.41.jpeg
 groups:
   - scholar
 affiliation: >-
-  Asst. Prof., Dept. of Economics, CHRIST (Deemed to be University), Bengaluru
-  and Programme Coordinator of the University's Nodal Office, Keralam.
+  Asst. Prof., Dept. of Economics and Programme Coordinator of the University's
+  Nodal Office, CHRIST (Deemed to be University), Bengaluru.
 shortBio: >-
   Godwin is an Assistant Professor in the Department of Economics at CHRIST
   (Deemed to be University), Bengaluru, and Programme Coordinator of the
