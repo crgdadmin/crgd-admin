@@ -1,6 +1,7 @@
 ---
 slug: "godwin-v-p "
 name: "Dr. Godwin V.P. "
+photo: /uploads/WhatsApp Image 2026-12-05 at 18.28.41.jpeg
 groups:
   - scholar
 affiliation: >-
