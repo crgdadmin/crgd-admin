@@ -2,7 +2,7 @@
 slug: jerin-c-jose
 name: Jerin C. Jose
 photo: /uploads/jerin c jose - jerin c jose.jpeg
-role: Associate - Economics
+role: Associate - Economy
 groups:
   - associate
 shortBio: >-
