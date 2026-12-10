@@ -1,10 +1,12 @@
 ---
 slug: vt-balram
-name: V.T. Balram
+name: Adv. V.T. Balram
 photo: /uploads/VT Balram.jpeg
 groups:
   - advisory-board
-affiliation: Member of Legislative Assembly, Keralam
+affiliation: >-
+  Member of Legislative Assembly, Keralam, currently leading the Committee on
+  Estimates. 
 shortBio: >-
   An Indian political leader, advocate, and Member of the Kerala Legislative
   Assembly (MLA) representing the Thrithala constituency in Palakkad district.
