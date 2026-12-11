@@ -2,7 +2,7 @@
 slug: ashraf-nehal
 name: Ashraf Nehal
 photo: /uploads/Picsart_26-10-28_07-47-15-962 - Ashraf Nehal.jpg
-role: Executive Director, Global Affairs and Climate Change
+role: Executive Director, Global Affairs and Climate Change - CRGD Academy
 groups:
   - governing-board
 shortBio: >-
@@ -25,4 +25,5 @@ x: https://x.com/ashrafnehal19
 featured: false
 order: 9
 placeholder: false
+centres: []
 ---
