@@ -2,7 +2,7 @@
 slug: hima-tara-sam
 name: Hima Tara Sam
 photo: /uploads/Hima T Sam.png
-role: Executive Director, Gender, State and Politics
+role: Executive Director, Gender, State and Politics - CRGD Academy
 groups:
   - governing-board
 shortBio: >-
@@ -19,4 +19,5 @@ linkedin: https://www.linkedin.com/in/hima-tara-sam-3046811ba?utm_source=share_v
 featured: false
 order: 11
 placeholder: false
+centres: []
 ---
