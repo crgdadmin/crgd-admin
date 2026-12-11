@@ -5,6 +5,9 @@ photo: /uploads/2b28872c-74ae-4e48-8349-d011b55a6ec3.jpeg
 role: Member, Advisory Board
 groups:
   - advisory-board
+affiliation: >-
+  A management professional and humanitarian with extensive experience in
+  corporate social responsibility, community development and social service.
 centres:
   - education
   - institutions-and-social-justice
