@@ -2,6 +2,7 @@
 slug: vt-balram
 name: Adv. V.T. Balram
 photo: /uploads/VT Balram.jpeg
+role: Member, Advisory Board
 groups:
   - advisory-board
 affiliation: >-
