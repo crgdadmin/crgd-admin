@@ -2,7 +2,7 @@
 slug: dr-anand-cp
 name: Dr. Anand Chekkottu Parambil
 photo: /uploads/Anand - Anand C P-1.png
-role: Director, Research & Strategy
+role: Director, Research and Strategy
 groups:
   - governing-board
 shortBio: >-
