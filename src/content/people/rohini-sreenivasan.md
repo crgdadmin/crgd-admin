@@ -2,7 +2,9 @@
 slug: rohini-sreenivasan
 name: "Rohini Sreenivasan "
 photo: /uploads/1001512036-removebg-preview (2).png
-role: "Director, Outreach and Partnerships. Head, Agriculture and Rural Development "
+role: >-
+  Director, Outreach and Partnerships. Head, Agriculture and Rural Development -
+  CRGD Academy
 groups:
   - governing-board
 centres:
