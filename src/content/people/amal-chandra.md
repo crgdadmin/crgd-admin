@@ -7,7 +7,7 @@ groups:
   - founder
   - governing-board
 affiliation: >-
-  Author, Policy Analyst and Columnist | National Affairs Editor, OPEN TAB | The
+  Author, Policy Analyst and Columnist. National Affairs Editor, OPEN TAB. The
   Statement Fellow, SFL
 expertise:
   - Democracy
