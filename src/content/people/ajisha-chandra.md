@@ -2,6 +2,7 @@
 slug: ajisha-chandra
 name: Ajisha C.
 photo: /uploads/Ajisha HS, 2.jpeg
+role: Domain Expert
 groups:
   - scholar
 affiliation: >-
