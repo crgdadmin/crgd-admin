@@ -18,11 +18,12 @@ summary: >-
   Narayan, Vice President and Head of Institutional Affairs.
 image: /uploads/CRGD, Dr. Muneer.jpeg
 photos:
-  - caption: "[Caption]"
-  - caption: "[Caption]"
-  - caption: "[Caption]"
-  - caption: "[Caption]"
-  - caption: "[Caption]"
+  - image: /uploads/CRGD, Dr. Muneer-1.jpeg
+    caption: >-
+      Mr. Amal Chandra, Founder and President of CRGD, Mr. Anand C.P., Director
+      of Research and Strategy, and Ms. Lekshmi Narayan, Vice President and Head
+      of Institutional Affairs with Dr. M.K. Muneer, Chairman of the Kerala
+      State Administrative Reforms Commission. 
 placeholder: false
 ---
 The Centre for Research on Governance and Development (CRGD) held a constructive meeting with Dr. M.K. Muneer, Chairman of the Kerala State Administrative Reforms Commission (Cabinet Rank), to discuss governance reform, public administration, institutional development and opportunities for research-driven policy collaboration.
