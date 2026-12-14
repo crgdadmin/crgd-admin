@@ -5,6 +5,13 @@ photo: /uploads/26b17857-8a2d-401e-b41b-667564f70612.png
 role: Senior Researcher
 groups:
   - researcher
+centres:
+  - education
+  - tourism
+  - tourism-and-culture
+  - urbanisation
+  - strategic-affairs-and-planning
+  - governance-finance-accountability
 shortBio: >-
   Jasna Jamal is a doctoral researcher in Structural and Geotechnical
   Engineering at Sapienza University of Rome, where she holds a fellowship
@@ -42,5 +49,4 @@ shortBio: >-
 linkedin: https://www.linkedin.com/in/jasna-jamal-2b8068175?utm_source=share_via&utm_content=profile&utm_medium=member_ios
 featured: false
 placeholder: false
-centres: []
 ---
