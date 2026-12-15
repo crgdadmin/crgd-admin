@@ -1,7 +1,7 @@
 ---
 slug: abhijay
 name: "Abhijay A. "
-photo: /uploads/1001511817.png
+photo: /uploads/WhatsApp Image 2026-12-07 at 15.22.43.jpeg
 role: Executive Director, CRGD Academy
 groups:
   - governing-board
