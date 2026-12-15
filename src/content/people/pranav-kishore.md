@@ -2,7 +2,7 @@
 slug: pranav-kishore
 name: Pranav Kishore Saxena
 photo: /uploads/PranavKishoreSaxena_Picture - Pranav Kishore Saxena.JPG
-role: Head, Education and Human Development
+role: Senior Lead, Education and Human Development - CRGD Academy
 groups:
   - scholar
 centres:
