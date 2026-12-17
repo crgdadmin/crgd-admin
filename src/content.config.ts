@@ -274,6 +274,7 @@ const openings = defineCollection({
     qualifications: list(),
     applyUrl: text(),
     applyEmail: text(),
+    posters: list(),
     ...common,
   }),
 });

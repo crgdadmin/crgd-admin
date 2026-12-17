@@ -1271,6 +1271,8 @@ a.tag:hover { background: var(--mist-blue); color: var(--deep-navy); }
 /* Portrait photos crop a little above centre, where faces usually are. */
 .gallery img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 35%; transition: transform 0.5s var(--ease); }
 .gallery button:hover img { transform: scale(1.04); }
+.poster-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1rem; }
+.poster-grid img { width: 100%; border-radius: var(--radius); border: 1px solid var(--line); }
 .gallery figcaption { font-size: 0.82rem; color: var(--subtle); margin-top: 0.45rem; }
 .lightbox { border: 0; padding: 0; background: transparent; max-width: min(92vw, 1200px); max-height: 92vh; width: auto; }
 .lightbox::backdrop { background: rgba(10, 27, 46, 0.92); }

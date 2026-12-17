@@ -805,7 +805,7 @@ content:
         label: Type
         type: select
         options:
-          values: [Full time, Part time, Contract, Consultant, Volunteer]
+          values: [Full time, Part time, Contract, Consultant, Volunteer, Associate / Intern]
       - { name: team, label: Team or vertical, type: string }
       - { name: location, label: Location, type: string }
       - { name: workMode, label: Work mode, type: string, description: "On site, Hybrid or Remote" }
@@ -816,7 +816,8 @@ content:
       - { name: qualifications, label: Qualifications, type: string, list: true }
       - { name: applyUrl, label: Online application link, type: string }
       - { name: applyEmail, label: Application email, type: string }
-      - { name: image, label: Image, type: image }
+      - { name: image, label: Image, type: image, description: "Shown when the link is shared on WhatsApp, LinkedIn and similar." }
+      - { name: posters, label: Posters, type: image, list: true, description: "Shown at full size at the end of the page." }
       - { name: placeholder, label: Placeholder, type: boolean }
       - { name: body, label: Description, type: rich-text }
 

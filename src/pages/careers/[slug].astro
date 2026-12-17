@@ -2,7 +2,7 @@
 import DetailPage from '../../components/DetailPage.astro';
 import { render } from 'astro:content';
 import { getOpenings, href, type Opening } from '../../lib/content';
-import { formatDate, site } from '../../lib/site';
+import { formatDate, site, url } from '../../lib/site';
 
 export async function getStaticPaths() {
   return (await getOpenings()).map((item) => ({ params: { slug: item.id }, props: { item } }));
@@ -13,6 +13,8 @@ const { Content } = await render(item);
 const openings = await getOpenings();
 const email = d.applyEmail || site.careersEmail;
 const open = d.status === 'Open';
+// schema.org job types; anything else is OTHER.
+const jobTypes: Record<string, string> = { 'Full time': 'FULL_TIME', 'Part time': 'PART_TIME', Contract: 'CONTRACTOR', Consultant: 'CONTRACTOR', Volunteer: 'VOLUNTEER', 'Associate / Intern': 'INTERN' };
 
 const schema = {
   '@context': 'https://schema.org',
@@ -21,7 +23,7 @@ const schema = {
   description: d.summary,
   datePosted: d.posted?.toISOString().slice(0, 10),
   validThrough: d.deadline?.toISOString().slice(0, 10),
-  employmentType: d.type.toUpperCase().replace(/\s+/g, '_'),
+  employmentType: jobTypes[d.type] ?? 'OTHER',
   hiringOrganization: { '@type': 'Organization', name: site.fullName },
   jobLocation: { '@type': 'Place', address: { '@type': 'PostalAddress', addressLocality: 'Thiruvananthapuram', addressRegion: 'Kerala', addressCountry: 'IN' } },
 };
@@ -36,6 +38,7 @@ const schema = {
   imageAlt={d.imageAlt}
   placeholder={d.placeholder}
   what="job opening"
+  showImage={false}
   schema={open ? schema : undefined}
   facts={[
     { label: 'Status', value: d.status },
@@ -66,9 +69,24 @@ const schema = {
         <ul class="prose">{d.qualifications.map((q) => <li>{q}</li>)}</ul>
       </div>
     )}
-    {open && (
+    {open && d.applyUrl && (
+      <div class="notice" style="margin-top:2.5rem">
+        <p>Apply through the <a href={d.applyUrl} target="_blank" rel="noopener noreferrer">online application form</a>. For questions, write to <a href={`mailto:${email}`}>{email}</a>. CRGD is an equal opportunity employer and welcomes applications from women, persons with disabilities and people from historically marginalised communities.</p>
+      </div>
+    )}
+    {open && !d.applyUrl && (
       <div class="notice" style="margin-top:2.5rem">
         <p>To apply, send a CV, a cover letter of no more than one page and one writing sample to <a href={`mailto:${email}`}>{email}</a> with the position title in the subject line. CRGD is an equal opportunity employer and welcomes applications from women, persons with disabilities and people from historically marginalised communities.</p>
+      </div>
+    )}
+    {d.posters.length > 0 && (
+      <div class="group-block">
+        <div class="group-head"><h2>Posters</h2></div>
+        <div class="poster-grid">
+          {d.posters.map((p, i) => (
+            <a href={url(p)} target="_blank" rel="noopener"><img src={url(p)} alt={`Poster ${i + 1} for ${d.title}`} loading="lazy" decoding="async" /></a>
+          ))}
+        </div>
       </div>
     )}
   </Fragment>
