@@ -1,5 +1,5 @@
 ---
-slug: associate-nine
+slug: sruthi-sk
 name: "Dr. Sruthi S. K. "
 photo: /uploads/IMG_6385 - Sruthi sreekumar-1.jpeg
 role: Senior Associate
@@ -28,4 +28,5 @@ linkedin: https://www.linkedin.com/in/dr-sruthi-s-k-a79505314
 featured: false
 order: 100
 placeholder: false
+centres: []
 ---
