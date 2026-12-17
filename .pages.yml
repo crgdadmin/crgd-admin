@@ -609,6 +609,7 @@ content:
       - { name: benefits, label: What participants receive, type: string, list: true }
       - { name: applyUrl, label: Online application link, type: string }
       - { name: applyEmail, label: Application email, type: string, description: "Leave empty to use the careers email from Site settings." }
+      - { name: posters, label: Posters, type: image, list: true, description: "Shown at full size at the end of the page." }
       - { name: centres, label: Research verticals, type: reference, options: *centres }
       - { name: featured, label: Featured, type: boolean }
       - { name: order, label: Order, type: number }

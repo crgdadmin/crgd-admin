@@ -2,7 +2,7 @@
 import DetailPage from '../../../components/DetailPage.astro';
 import { render } from 'astro:content';
 import { getPrograms, href, type Program } from '../../../lib/content';
-import { categoryLabel, categories, formatDate, site, applicationForProgram } from '../../../lib/site';
+import { categoryLabel, categories, formatDate, site, applicationForProgram, url } from '../../../lib/site';
 
 export async function getStaticPaths() {
   const valid = new Set(categories('programs').map((c) => c.slug));
@@ -61,6 +61,16 @@ const canApply = /open|rolling/i.test(d.status) && !/closed/i.test(d.status);
       <div class="group-block">
         <div class="group-head"><h2>What you receive</h2></div>
         <ul class="prose">{d.benefits.map((e) => <li>{e}</li>)}</ul>
+      </div>
+    )}
+    {d.posters.length > 0 && (
+      <div class="group-block">
+        <div class="group-head"><h2>Posters</h2></div>
+        <div class="poster-grid">
+          {d.posters.map((p, i) => (
+            <a href={url(p)} target="_blank" rel="noopener"><img src={url(p)} alt={`Poster ${i + 1} for ${d.title}`} loading="lazy" decoding="async" /></a>
+          ))}
+        </div>
       </div>
     )}
   </Fragment>

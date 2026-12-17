@@ -166,6 +166,7 @@ const programs = defineCollection({
     benefits: list(),
     applyUrl: text(),
     applyEmail: text(),
+    posters: list(),
     centres: list(),
     ...common,
   }),
