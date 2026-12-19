@@ -1,7 +1,7 @@
 ---
 slug: "maria-oommen "
 name: Dr. Maria Oommen
-photo: /uploads/2b28872c-74ae-4e48-8349-d011b55a6ec3.jpeg
+photo: /uploads/WhatsApp Image 2026-12-19 at 17.38.54.jpeg
 role: Member, Advisory Board
 groups:
   - advisory-board
