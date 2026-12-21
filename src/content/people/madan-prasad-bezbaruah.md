@@ -5,6 +5,9 @@ photo: /uploads/Bezberuah.jpg
 role: Member, Advisory Board
 groups:
   - advisory-board
+affiliation: >-
+  Former Secretary to the Government of India, he also served as a Member of the
+  North Eastern Council in the rank of Minister of State.
 shortBio: >-
   Mr. Madan Prasad Bezbaruah is a former Secretary to the Government of India,
   Ministry of Tourism, and the longest-serving incumbent in the position. He
@@ -28,4 +31,5 @@ shortBio: >-
 featured: true
 order: 4
 placeholder: false
+centres: []
 ---
