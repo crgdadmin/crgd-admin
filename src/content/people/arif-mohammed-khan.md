@@ -2,7 +2,7 @@
 slug: arif-mohammed-khan
 name: Shri Arif Mohammed Khan
 photo: /uploads/Photo of Hon'ble Governor Shri Arif Mohammed Khan.jpg
-role: "Senior Advisor "
+role: Member, Advisory Board
 groups:
   - advisory-board
 affiliation: Former Union Minister, and former Governor of Kerala and Bihar
