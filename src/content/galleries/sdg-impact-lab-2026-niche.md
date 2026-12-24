@@ -1,41 +1,41 @@
 ---
 slug: sdg-impact-lab-2026-niche
-title: Amal Chandra leads SDG Impact Lab 2026 at Noorul Islam Centre for Higher
+title: >-
+  Amal Chandra leads SDG Impact Lab 2026 at Noorul Islam Centre for Higher
   Education, Kanyakumari
 date: 2026-12-22
 location: NICHE, Kanyakumari, Tamil Nadu
-summary: Amal Chandra, Founder and President of CRGD, was the resource person
-  for "SDG Impact Lab 2026, From Awareness to Action", a workshop on the UN
-  Sustainable Development Goals organised by the Department of Political Science
-  at NICHE.
+summary: >-
+  Amal Chandra, Founder and President of CRGD, was the resource person for "SDG
+  Impact Lab 2026, From Awareness to Action", a workshop on the UN Sustainable
+  Development Goals organised by the Department of Political Science, NICHE, in
+  association with the CRGD. 
 image: /uploads/sdg-impact-lab-2026-niche-amal-chandra-presenting.jpg
-imageAlt: Amal Chandra gesturing towards a slide titled "Why the goals must be
-  understood together" on a classroom screen, with students seated in front.
+imageAlt: >-
+  Amal Chandra gesturing towards a slide titled "Why the goals must be
+  understood together" on a screen, with students seated in front.
 photos:
   - image: /uploads/sdg-impact-lab-2026-niche-amal-chandra-presenting.jpg
-    caption: Amal Chandra, Founder and President of CRGD, explains why the
-      Sustainable Development Goals must be understood together, with examples
-      from education and gender equality, climate and livelihoods, and water and
+    caption: >-
+      Amal Chandra, Founder and President of CRGD, explains why the Sustainable
+      Development Goals must be understood together, with examples from
+      education and gender equality, climate and livelihoods, and water and
       public health.
-    credit: ""
   - image: /uploads/sdg-impact-lab-2026-niche-session.jpg
-    caption: Students at the workshop in the Smart Room of the Department of
-      Political Science, as the session turns to how global goals become public
-      policy.
-    credit: ""
+    caption: >-
+      Students at the workshop in the Smart Room of the Department of Political
+      Science, as the session turns to how global goals become public policy.
   - image: /uploads/sdg-impact-lab-2026-niche-group.jpg
-    caption: Amal Chandra (centre, in maroon) with students of Noorul Islam Centre
-      for Higher Education at the workshop.
-    credit: ""
+    caption: >-
+      Amal Chandra (centre, in maroon) with students of Noorul Islam Centre for
+      Higher Education (NICHE) at the workshop.
   - image: /uploads/sdg-impact-lab-2026-niche-poster.jpg
-    caption: "The workshop poster: SDG Impact Lab 2026, From Awareness to Action,
-      22 December 2026."
-    credit: ""
-featured: false
+    caption: >-
+      The workshop poster: SDG Impact Lab 2026, From Awareness to Action, 22
+      December 2026.
 placeholder: false
 ---
-
-[Amal Chandra](/people/amal-chandra), Founder and President of the Centre for Research on Governance and Development (CRGD), was the resource person for **SDG Impact Lab 2026: From Awareness to Action**, an awareness and action workshop on the United Nations Sustainable Development Goals. It was organised by the Department of Political Science at Noorul Islam Centre for Higher Education (NICHE), Kanyakumari, a deemed-to-be university, and held in the department's Smart Room on Tuesday 22 December 2026.
+[Amal Chandra](/people/amal-chandra), Founder and President of the Centre for Research on Governance and Development (CRGD), was the resource person for **SDG Impact Lab 2026: From Awareness to Action**, an awareness and action workshop on the United Nations Sustainable Development Goals. It was organised by the Department of Political Science at Noorul Islam Centre for Higher Education (NICHE), Kanyakumari, a deemed-to-be university, in association with the CRGD, and held in the department's Smart Room on Tuesday 22 December 2026.
 
 The session asked students to read the goals as a connected agenda rather than a list of separate targets. Three examples of policy interdependence anchored the discussion:
 
