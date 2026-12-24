@@ -4,7 +4,7 @@ title: >-
   Amal Chandra leads SDG Impact Lab 2026 at Noorul Islam Centre for Higher
   Education (NICHE), Kanyakumari
 date: 2026-12-22
-location: NICHE, Kanyakumari, Tamil Nadu
+location: NICHE, Kanyakumari
 summary: >-
   Amal Chandra, Founder and President of CRGD, was the resource person for "SDG
   Impact Lab 2026, From Awareness to Action", a workshop on the UN Sustainable
