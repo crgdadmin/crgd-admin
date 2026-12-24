@@ -35,7 +35,7 @@ photos:
       December 2026.
 placeholder: false
 ---
-[Amal Chandra](/people/amal-chandra), Founder and President of the Centre for Research on Governance and Development (CRGD), was the resource person for **SDG Impact Lab 2026: From Awareness to Action**, an awareness and action workshop on the United Nations Sustainable Development Goals. It was organised by the Department of Political Science at Noorul Islam Centre for Higher Education (NICHE), Kanyakumari, a deemed-to-be university, in association with the CRGD, and held in the department's Smart Room on Tuesday 22 December 2026.
+[Amal Chandra](/people/amal-chandra), Founder and President of the Centre for Research on Governance and Development (CRGD), served as the resource person for **SDG Impact Lab 2026: From Awareness to Action**, an awareness-and-action workshop on the United Nations Sustainable Development Goals. It was organised by the Department of Political Science at Noorul Islam Centre for Higher Education (NICHE), Kanyakumari, a deemed-to-be university, in association with the CRGD, and held in the department's Smart Room on Tuesday 22 December 2026.
 
 The session asked students to read the goals as a connected agenda rather than a list of separate targets. Three examples of policy interdependence anchored the discussion:
 
@@ -43,6 +43,6 @@ The session asked students to read the goals as a connected agenda rather than a
 - **Climate and livelihoods:** floods, heat and coastal change affect food systems, housing, health and the incomes of vulnerable communities.
 - **Water and public health:** safe water and sanitation support health, dignity, school attendance and more equal care responsibilities.
 
-The lesson drawn from them was that public policy requires joined-up thinking, not isolated departmental solutions. The workshop then turned to how global goals become public policy.
+The lesson was that public policy requires joined-up thinking, not isolated departmental solutions. The workshop then turned to how global goals become public policy.
 
-CRGD thanks the Department of Political Science at NICHE for the invitation, and the students for taking part.
+CRGD thanks the Department of Political Science at NICHE, especially faculty members Mohammed Ashiq K. and P.M. Mohammed Jubair, for the invitation, and the students for taking part.
