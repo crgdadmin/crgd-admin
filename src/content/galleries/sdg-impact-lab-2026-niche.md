@@ -2,7 +2,7 @@
 slug: sdg-impact-lab-2026-niche
 title: >-
   Amal Chandra leads SDG Impact Lab 2026 at Noorul Islam Centre for Higher
-  Education, Kanyakumari
+  Education (NICHE), Kanyakumari
 date: 2026-12-22
 location: NICHE, Kanyakumari, Tamil Nadu
 summary: >-
