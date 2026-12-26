@@ -1,15 +1,27 @@
 ---
 slug: beyond-climate-pledges-global-south
-title: "Beyond Climate Pledges: Bridging the Adaptation and Technology Gap in the
-  Global South"
+title: >-
+  Beyond Climate Pledges: Bridging the Adaptation and Technology Gap in the
+  Global South
 type: commentary
 date: 2026-11-19
-summary: Climate disasters fall hardest on the Global South, yet adaptation
-  finance and technology transfer from the Global North remain a fraction of
-  what is needed. COP31 in Antalya is a chance to close that gap.
 authors:
-  - researcher-two
+  - thirunavukarasu-s
   - contributer-faheema-basheer
+summary: >-
+  Climate disasters fall hardest on the Global South, yet adaptation finance and
+  technology transfer from the Global North remain a fraction of what is needed.
+  COP31 in Antalya is a chance to close that gap.
+image: /uploads/nepal-glacier-collapse-flood-esa.jpg
+imageAlt: >-
+  Satellite image of northern Nepal, with clouds, green valleys and blue glacier
+  ice, labelled to show the collapsed glacier and the path of flood water and
+  debris down the valley.
+imageCaption: >-
+  Satellite view of the glacier collapse and flash flood in northern Nepal,
+  captured by Landsat 9 on 26 August 2026, about two hours after the glacier
+  collapsed. Image by the European Space Agency (ESA), via Wikimedia Commons, CC
+  BY 4.0, cropped.
 centres:
   - environment-and-disaster-management
   - foreign-policy-and-global-affairs
@@ -19,14 +31,6 @@ tags:
   - Climate finance
   - Global South
   - Adaptation
-image: /uploads/nepal-glacier-collapse-flood-esa.jpg
-imageAlt: Satellite image of northern Nepal, with clouds, green valleys and blue
-  glacier ice, labelled to show the collapsed glacier and the path of flood
-  water and debris down the valley.
-imageCaption: Satellite view of the glacier collapse and flash flood in northern
-  Nepal, captured by Landsat 9 on 26 August 2026, about two hours after the
-  glacier collapsed. Image by the European Space Agency (ESA), via Wikimedia
-  Commons, CC BY 4.0, cropped.
 featured: false
 placeholder: false
 ---
