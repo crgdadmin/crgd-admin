@@ -4,6 +4,7 @@ title: >-
   Rediscovering Tagore's Gitanjali from Sri Aurobindo's Perspective: New
   Monograph by Deeksha Tyagi
 date: 2026-12-28
+location: Pondicherry
 summary: >-
   Deeksha Tyagi, Director, International Relations, CRGD has published a
   monograph with the Sri Aurobindo Centre for Advanced Research (SACAR),
