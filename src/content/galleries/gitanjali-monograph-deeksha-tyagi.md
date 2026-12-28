@@ -13,6 +13,8 @@ image: /uploads/e1d6bfdd-9fbb-4076-bdef-7f3492020532.jpeg
 imageAlt: >-
   Cover of the monograph Rediscovering Tagore's Gitanjali from Sri Aurobindo's
   Perspective by Deeksha Tyagi.
+photos:
+  - image: /uploads/e1d6bfdd-9fbb-4076-bdef-7f3492020532-1.jpeg
 placeholder: false
 ---
 The Centre for Research on Governance and Development (CRGD) is proud to share that Deeksha Tyagi, Director of International Programmes and a founding member of CRGD, has published her monograph "Rediscovering Tagore's Gitanjali from Sri Aurobindo's Perspective". The book is published by the SACAR Trust, Sri Aurobindo Centre for Advanced Research, Puducherry (2026).
