@@ -5,9 +5,6 @@ photo: /uploads/53439 - DIVYA T J.JPG
 role: Associate, Communications
 groups:
   - associate
-affiliation: >-
-  Research Associate and Teaching Assistant, Department of English, Vellore
-  Institute of Technology (VIT), Chennai.
 centres:
   - education
   - employment
